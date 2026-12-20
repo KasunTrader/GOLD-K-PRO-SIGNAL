@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOLD K PRO SIGNAL</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080d18;
+ color:white;
+ font-family:Arial,sans-serif;
+ padding:15px;
+}
+header{
+ text-align:center;
+ color:#f5c542;
+ font-size:25px;
+ font-weight:bold;
+ padding:20px 5px;
+}
+.sub{text-align:center;color:#aaa;font-size:12px}
+.card{
+ background:#141e30;
+ border:1px solid #293b53;
+ border-radius:12px;
+ padding:16px;
+ margin:13px 0;
+}
+h3{color:#f5c542;margin-top:0}
+.price{
+ font-size:32px;
+ color:#f5c542;
+ font-weight:bold;
+ text-align:center;
+}
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:10px;
+}
+.box{
+ background:#202e43;
+ padding:13px;
+ border-radius:9px;
+ text-align:center;
+}
+.value{font-size:19px;color:#fff;margin-top:8px}
+.wait{color:#ffbd45;font-weight:bold}
+.green{color:#00e69a}
+.red{color:#ff5364}
+button{
+ width:100%;
+ background:#e8b82d;
+ border:0;
+ padding:13px;
+ border-radius:8px;
+ font-weight:bold;
+ font-size:15px;
+}
+.footer{text-align:center;color:#777;font-size:11px;padding:20px}
+</style>
+</head>
+<body>
+
+<header>GOLD K PRO SIGNAL</header>
+<div class="sub">PROFESSIONAL XAU/USD TRADING SYSTEM</div>
+
+<div class="card">
+<h3>LIVE GOLD PRICE</h3>
+<div class="price">XAU/USD</div>
+<p style="text-align:center;color:#aaa">
+TradingView Live Chart
+</p>
+<div id="tradingview_chart" style="height:350px"></div>
+</div>
+
+<div class="card">
+<h3>TIMEFRAME ANALYSIS</h3>
+<div class="grid">
+<div class="box">4H <div class="value wait">WAIT</div></div>
+<div class="box">1H <div class="value wait">WAIT</div></div>
+<div class="box">15M <div class="value wait">WAIT</div></div>
+<div class="box">5M <div class="value wait">WAIT</div></div>
+<div class="box">1M <div class="value wait">WAIT</div></div>
+</div>
+</div>
+
+<div class="card">
+<h3>TRADING SIGNAL</h3>
+<div class="value wait">WAIT - NO CONFIRMED SIGNAL</div>
+<br>
+<div class="grid">
+<div class="box">ENTRY<div class="value">---</div></div>
+<div class="box">STOP LOSS<div class="value">---</div></div>
+<div class="box">TAKE PROFIT<div class="value">---</div></div>
+<div class="box">RISK / REWARD<div class="value">---</div></div>
+</div>
+</div>
+
+<div class="card">
+<h3>SMC MARKET ANALYSIS</h3>
+<p>Market Structure: WAIT</p>
+<p>Liquidity Sweep: WAIT</p>
+<p>BOS / CHOCH: WAIT</p>
+<p>Order Blocks: WAIT</p>
+<p>Fair Value Gap: WAIT</p>
+<p>RSI / MACD: WAIT</p>
+</div>
+
+<div class="card">
+<h3>SIGNAL HISTORY</h3>
+<p>No confirmed signals yet.</p>
+</div>
+
+<div class="card">
+<h3>RISK MANAGEMENT</h3>
+<p>Risk Amount: $100</p>
+<p>Risk Reward: 1:2</p>
+<p>Protect your capital.</p>
+</div>
+
+<div class="footer">
+GOLD K PRO SIGNAL © 2026<br>
+Trading involves risk. Signals require confirmation.
+</div>
+
+<script src="https://s3.tradingview.com/tv.js"></script>
+<script>
+new TradingView.widget({
+ "autosize":true,
+ "symbol":"OANDA:XAUUSD",
+ "interval":"15",
+ "timezone":"Asia/Colombo",
+ "theme":"dark",
+ "style":"1",
+ "locale":"en",
+ "enable_publishing":false,
+ "hide_top_toolbar":false,
+ "allow_symbol_change":true,
+ "container_id":"tradingview_chart"
+});
+</script>
+
+</body>
+</html>
