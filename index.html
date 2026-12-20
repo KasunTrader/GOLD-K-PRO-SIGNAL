@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GOLD K PRO SIGNAL</title>
+
 <style>
 *{box-sizing:border-box}
 body{
@@ -11,136 +12,187 @@ body{
  background:#080d18;
  color:white;
  font-family:Arial,sans-serif;
- padding:15px;
 }
 header{
+ background:#111c30;
+ padding:20px;
  text-align:center;
- color:#f5c542;
- font-size:25px;
- font-weight:bold;
- padding:20px 5px;
+ border-bottom:2px solid gold;
 }
-.sub{text-align:center;color:#aaa;font-size:12px}
+h1{color:gold;margin:5px}
+.container{padding:15px;max-width:900px;margin:auto}
 .card{
- background:#141e30;
- border:1px solid #293b53;
- border-radius:12px;
+ background:#142137;
  padding:16px;
- margin:13px 0;
+ margin:14px 0;
+ border-radius:12px;
+ border:1px solid #34445c;
 }
-h3{color:#f5c542;margin-top:0}
-.price{
- font-size:32px;
- color:#f5c542;
- font-weight:bold;
- text-align:center;
-}
-.grid{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:10px;
-}
-.box{
- background:#202e43;
- padding:13px;
- border-radius:9px;
- text-align:center;
-}
-.value{font-size:19px;color:#fff;margin-top:8px}
-.wait{color:#ffbd45;font-weight:bold}
-.green{color:#00e69a}
-.red{color:#ff5364}
+h2{color:gold;font-size:19px}
+.price{font-size:30px;color:#00e6a0}
 button{
- width:100%;
- background:#e8b82d;
+ padding:12px;
  border:0;
- padding:13px;
- border-radius:8px;
+ border-radius:7px;
+ margin:5px;
  font-weight:bold;
- font-size:15px;
+ cursor:pointer;
 }
-.footer{text-align:center;color:#777;font-size:11px;padding:20px}
+.buy{background:#00c987;color:black}
+.sell{background:#ff465d;color:white}
+input,select{
+ width:100%;
+ padding:12px;
+ margin:7px 0;
+ border-radius:6px;
+ border:1px solid #53647c;
+ background:#091426;
+ color:white;
+}
+table{width:100%;border-collapse:collapse}
+td,th{padding:10px;border-bottom:1px solid #34445c}
+.green{color:#00e6a0}
+.red{color:#ff465d}
 </style>
 </head>
+
 <body>
 
-<header>GOLD K PRO SIGNAL</header>
-<div class="sub">PROFESSIONAL XAU/USD TRADING SYSTEM</div>
+<header>
+<h1>GOLD K PRO SIGNAL</h1>
+<p>PROFESSIONAL GOLD TRADING SYSTEM</p>
+<p>XAU/USD • SMC • MULTI TIMEFRAME</p>
+</header>
+
+<div class="container">
 
 <div class="card">
-<h3>LIVE GOLD PRICE</h3>
+<h2>LIVE GOLD PRICE</h2>
 <div class="price">XAU/USD</div>
-<p style="text-align:center;color:#aaa">
-TradingView Live Chart
-</p>
-<div id="tradingview_chart" style="height:350px"></div>
+<p>Connect a live market data feed for real-time pricing.</p>
 </div>
 
 <div class="card">
-<h3>TIMEFRAME ANALYSIS</h3>
-<div class="grid">
-<div class="box">4H <div class="value wait">WAIT</div></div>
-<div class="box">1H <div class="value wait">WAIT</div></div>
-<div class="box">15M <div class="value wait">WAIT</div></div>
-<div class="box">5M <div class="value wait">WAIT</div></div>
-<div class="box">1M <div class="value wait">WAIT</div></div>
-</div>
-</div>
-
-<div class="card">
-<h3>TRADING SIGNAL</h3>
-<div class="value wait">WAIT - NO CONFIRMED SIGNAL</div>
-<br>
-<div class="grid">
-<div class="box">ENTRY<div class="value">---</div></div>
-<div class="box">STOP LOSS<div class="value">---</div></div>
-<div class="box">TAKE PROFIT<div class="value">---</div></div>
-<div class="box">RISK / REWARD<div class="value">---</div></div>
-</div>
+<h2>MULTI TIMEFRAME ANALYSIS</h2>
+<table>
+<tr><th>TIMEFRAME</th><th>TREND</th></tr>
+<tr><td>4H</td><td>WAIT</td></tr>
+<tr><td>1H</td><td>WAIT</td></tr>
+<tr><td>15M</td><td>WAIT</td></tr>
+<tr><td>5M</td><td>WAIT</td></tr>
+<tr><td>1M</td><td>WAIT</td></tr>
+</table>
 </div>
 
 <div class="card">
-<h3>SMC MARKET ANALYSIS</h3>
-<p>Market Structure: WAIT</p>
-<p>Liquidity Sweep: WAIT</p>
-<p>BOS / CHOCH: WAIT</p>
-<p>Order Blocks: WAIT</p>
-<p>Fair Value Gap: WAIT</p>
-<p>RSI / MACD: WAIT</p>
+<h2>BUY / SELL SIGNAL</h2>
+<label>Signal Type</label>
+<select id="signal">
+<option>BUY</option>
+<option>SELL</option>
+</select>
+
+<label>Entry Price</label>
+<input id="entry" type="number" step="0.01" placeholder="Entry">
+
+<label>Stop Loss</label>
+<input id="sl" type="number" step="0.01" placeholder="Stop Loss">
+
+<label>Take Profit</label>
+<input id="tp" type="number" step="0.01" placeholder="Take Profit">
+
+<button class="buy" onclick="addSignal()">ADD SIGNAL</button>
 </div>
 
 <div class="card">
-<h3>SIGNAL HISTORY</h3>
-<p>No confirmed signals yet.</p>
+<h2>SMC MARKET ANALYSIS</h2>
+<p>☑ Market Structure</p>
+<p>☑ BOS / CHOCH</p>
+<p>☑ Liquidity Sweep</p>
+<p>☑ Order Blocks</p>
+<p>☑ Fair Value Gap</p>
+<p>☑ RSI / MACD Divergence</p>
+<p class="green">Multi-timeframe confirmation system</p>
 </div>
 
 <div class="card">
-<h3>RISK MANAGEMENT</h3>
-<p>Risk Amount: $100</p>
-<p>Risk Reward: 1:2</p>
-<p>Protect your capital.</p>
+<h2>SIGNAL HISTORY</h2>
+<table>
+<thead>
+<tr><th>TYPE</th><th>ENTRY</th><th>SL</th><th>TP</th></tr>
+</thead>
+<tbody id="history"></tbody>
+</table>
 </div>
 
-<div class="footer">
-GOLD K PRO SIGNAL © 2026<br>
-Trading involves risk. Signals require confirmation.
+<div class="card">
+<h2>RISK CALCULATOR</h2>
+<label>Account Balance ($)</label>
+<input id="balance" type="number" value="1000">
+
+<label>Risk Percentage (%)</label>
+<input id="risk" type="number" value="1">
+
+<label>Stop Loss Distance ($)</label>
+<input id="distance" type="number" value="5">
+
+<button onclick="calculate()">CALCULATE</button>
+<h3 id="result">Risk: $0</h3>
 </div>
 
-<script src="https://s3.tradingview.com/tv.js"></script>
+</div>
+
 <script>
-new TradingView.widget({
- "autosize":true,
- "symbol":"OANDA:XAUUSD",
- "interval":"15",
- "timezone":"Asia/Colombo",
- "theme":"dark",
- "style":"1",
- "locale":"en",
- "enable_publishing":false,
- "hide_top_toolbar":false,
- "allow_symbol_change":true,
- "container_id":"tradingview_chart"
-});
+function addSignal(){
+ const type=document.getElementById("signal").value;
+ const entry=document.getElementById("entry").value;
+ const sl=document.getElementById("sl").value;
+ const tp=document.getElementById("tp").value;
+
+ if(!entry||!sl||!tp){
+ alert("Enter all signal details");
+ return;
+ }
+
+ const signal={type,entry,sl,tp};
+
+ let history=JSON.parse(localStorage.getItem("goldHistory")||"[]");
+ history.unshift(signal);
+
+ localStorage.setItem("goldHistory",JSON.stringify(history));
+ showHistory();
+ alert("Signal Saved Successfully");
+}
+
+function showHistory(){
+ const history=JSON.parse(localStorage.getItem("goldHistory")||"[]");
+ document.getElementById("history").innerHTML=
+ history.map(s=>`
+ <tr>
+ <td class="${s.type==="BUY"?"green":"red"}">${s.type}</td>
+ <td>${s.entry}</td>
+ <td>${s.sl}</td>
+ <td>${s.tp}</td>
+ </tr>`).join("");
+}
+
+function calculate(){
+ const balance=Number(document.getElementById("balance").value);
+ const risk=Number(document.getElementById("risk").value);
+ const distance=Number(document.getElementById("distance").value);
+
+ if(balance<=0||risk<=0||distance<=0){
+ alert("Enter valid numbers");
+ return;
+ }
+
+ const amount=balance*risk/100;
+ document.getElementById("result").innerHTML=
+ "Risk Amount: $"+amount.toFixed(2)+
+ "<br>Risk Distance: $"+distance.toFixed(2);
+}
+
+showHistory();
 </script>
 
 </body>
